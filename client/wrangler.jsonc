@@ -1,12 +1,21 @@
 {
   "$schema": "node_modules/wrangler/config-schema.json",
   "main": "@astrojs/cloudflare/entrypoints/server",
-  "name": "mma-v2",
+  "name": "mma",
   "compatibility_date": "2026-01-01",
   "compatibility_flags": ["nodejs_compat", "global_fetch_strictly_public"],
   "assets": {
     "binding": "ASSETS",
     "directory": "./dist"
+  },
+  // Public, non-secret values. Declared here so `wrangler deploy` keeps them
+  // (vars set only in the dashboard are dropped on every deploy). The two
+  // secrets (KEYSTATIC_GITHUB_CLIENT_SECRET, KEYSTATIC_SECRET) live in the
+  // dashboard and survive deploys. The slug must ALSO be present at build
+  // time, since keystatic.config.ts picks GitHub storage from it.
+  "vars": {
+    "KEYSTATIC_GITHUB_CLIENT_ID": "Iv23liCTM31GzZwKHum2",
+    "PUBLIC_KEYSTATIC_GITHUB_APP_SLUG": "mma-keystatic"
   },
   "observability": {
     "enabled": true

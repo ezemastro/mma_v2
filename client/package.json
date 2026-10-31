@@ -10,7 +10,8 @@
     "build": "astro build",
     "preview": "astro preview",
     "astro": "astro",
-    "migrate:obras": "node scripts/migrate-obras.mjs"
+    "migrate:obras": "node scripts/migrate-obras.mjs",
+    "deploy": "PUBLIC_KEYSTATIC_GITHUB_APP_SLUG=mma-keystatic astro build && wrangler deploy"
   },
   "dependencies": {
     "@astrojs/check": "^0.9.8",
