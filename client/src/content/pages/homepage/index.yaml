@@ -16,7 +16,7 @@ sections:
   - discriminant: cards
     value:
       title: Nuestros Diferenciales
-      variante: imagen-lista
+      variante: imagen-debajo
       tono: muted
       image: /src/assets/cms/sections/1/value/image.png
       content:
@@ -44,7 +44,7 @@ sections:
         - title: Pericias Técnicas
           icon: pericias-tecnicas
           link: {}
-        - title: Inspección y/o Verificación Estructuras Ejecutadas
+        - title: Inspección y/o Verificación de Estructuras Ejecutadas
           icon: inspeccion-verificacion
           link: {}
   - discriminant: text
@@ -96,7 +96,7 @@ sections:
           link:
             href: >-
               https://caras.perfil.com/noticias/caras-like/diseno-y-calculo-estructural.phtml
-            label: Mira la nota en CARAS
+            label: Mirá la nota en CARAS
   - discriminant: text
     value:
       title: Política de Calidad
@@ -164,7 +164,7 @@ sections:
           logo: /src/assets/cms/sections/7/value/content/26/logo.jpg
         - name: Estudio Artagaveytia - Mantel Arquitectos
           logo: /src/assets/cms/sections/7/value/content/27/logo.jpg
-        - name: Estudio Gambotto arq
+        - name: Arq. Gabriel Gambotto
           logo: /src/assets/cms/sections/7/value/content/28/logo.webp
         - name: Estudio Gonzalez y Asociados
           logo: /src/assets/cms/sections/7/value/content/29/logo.jpg
@@ -234,7 +234,7 @@ sections:
           logo: /src/assets/cms/sections/7/value/content/61/logo.jpg
         - name: Pampamix
           logo: /src/assets/cms/sections/7/value/content/62/logo.png
-        - name: Pedro Podestá
+        - name: Podestá Arquitectura
           logo: /src/assets/cms/sections/7/value/content/63/logo.png
         - name: Prenova
           logo: /src/assets/cms/sections/7/value/content/64/logo.jpg
@@ -243,51 +243,67 @@ sections:
         - name: Pucara Original arq
           logo: /src/assets/cms/sections/7/value/content/66/logo.png
         - name: Punto y Coma
-          logo: /src/assets/cms/sections/7/value/content/67/logo.jpg
-        - name: Punto y Coma
+          logo: /src/assets/cms/sections/7/value/content/67/logo.png
+        - name: Qarqs
           logo: /src/assets/cms/sections/7/value/content/68/logo.png
-        - name: Q arqs
-          logo: /src/assets/cms/sections/7/value/content/69/logo.png
         - name: Queija - grifería Peirano
-          logo: /src/assets/cms/sections/7/value/content/70/logo.webp
-        - name: Rosbaco
-          logo: /src/assets/cms/sections/7/value/content/71/logo.jpg
+          logo: /src/assets/cms/sections/7/value/content/69/logo.webp
+        - name: Rosbaco Partners
+          logo: /src/assets/cms/sections/7/value/content/70/logo.jpg
         - name: San Giuliano Proyecto y Construccion
-          logo: /src/assets/cms/sections/7/value/content/72/logo.png
+          logo: /src/assets/cms/sections/7/value/content/71/logo.png
         - name: Sentrisense
-          logo: /src/assets/cms/sections/7/value/content/73/logo.png
+          logo: /src/assets/cms/sections/7/value/content/72/logo.png
         - name: Social Arquitectos
-          logo: /src/assets/cms/sections/7/value/content/74/logo.jpg
-        - name: Tarq
-          logo: /src/assets/cms/sections/7/value/content/75/logo.png
+          logo: /src/assets/cms/sections/7/value/content/73/logo.jpg
+        - name: Tarq Construcciones
+          logo: /src/assets/cms/sections/7/value/content/74/logo.png
         - name: Telecentro
-          logo: /src/assets/cms/sections/7/value/content/76/logo.jpg
+          logo: /src/assets/cms/sections/7/value/content/75/logo.jpg
         - name: Tolder
-          logo: /src/assets/cms/sections/7/value/content/77/logo.webp
+          logo: /src/assets/cms/sections/7/value/content/76/logo.webp
         - name: Topyed - Ver
-          logo: /src/assets/cms/sections/7/value/content/78/logo.jpg
+          logo: /src/assets/cms/sections/7/value/content/77/logo.jpg
         - name: Tri tankers
-          logo: /src/assets/cms/sections/7/value/content/79/logo.jpg
+          logo: /src/assets/cms/sections/7/value/content/78/logo.jpg
         - name: UAI
-          logo: /src/assets/cms/sections/7/value/content/80/logo.webp
+          logo: /src/assets/cms/sections/7/value/content/79/logo.webp
         - name: Universidad Nacional de San Antonio de Areco
-          logo: /src/assets/cms/sections/7/value/content/81/logo.png
+          logo: /src/assets/cms/sections/7/value/content/80/logo.png
         - name: Urban Box
-          logo: /src/assets/cms/sections/7/value/content/82/logo.jpg
+          logo: /src/assets/cms/sections/7/value/content/81/logo.jpg
         - name: VGM arquitectura
-          logo: /src/assets/cms/sections/7/value/content/83/logo.png
+          logo: /src/assets/cms/sections/7/value/content/82/logo.png
         - name: Vacker Hus
-          logo: /src/assets/cms/sections/7/value/content/84/logo.jpg
+          logo: /src/assets/cms/sections/7/value/content/83/logo.jpg
         - name: Valdemarin
-          logo: /src/assets/cms/sections/7/value/content/85/logo.jpg
-        - name: Viarq
-          logo: /src/assets/cms/sections/7/value/content/86/logo.png
+          logo: /src/assets/cms/sections/7/value/content/84/logo.jpg
+        - name: Viarq Construcciones S.A.
+          logo: /src/assets/cms/sections/7/value/content/85/logo.png
         - name: Villazala Elias arqs
+          logo: /src/assets/cms/sections/7/value/content/86/logo.jpg
+        - name: Xencal SRL
           logo: /src/assets/cms/sections/7/value/content/87/logo.jpg
-        - name: Xencal Estructuras
-          logo: /src/assets/cms/sections/7/value/content/88/logo.jpg
         - name: Yacoub Developers
-          logo: /src/assets/cms/sections/7/value/content/89/logo.jpeg
+          logo: /src/assets/cms/sections/7/value/content/88/logo.jpeg
+        - name: "Aeropuertos 2000"
+          logo: /src/assets/cms/sections/7/value/content/89/logo.svg
+        - name: "Botner-Pecina Arquitectos"
+          logo: /src/assets/cms/sections/7/value/content/90/logo.png
+        - name: "Estudio CFyA"
+          logo: /src/assets/cms/sections/7/value/content/91/logo.png
+        - name: "Colegio St. John's"
+          logo: /src/assets/cms/sections/7/value/content/92/logo.png
+        - name: "FADU"
+          logo: /src/assets/cms/sections/7/value/content/93/logo.png
+        - name: "FG&M SA"
+          logo: /src/assets/cms/sections/7/value/content/94/logo.png
+        - name: "LM Urbania"
+          logo: /src/assets/cms/sections/7/value/content/95/logo.png
+        - name: "Prina SA"
+          logo: /src/assets/cms/sections/7/value/content/96/logo.png
+        - name: "YPF"
+          logo: /src/assets/cms/sections/7/value/content/97/logo.webp
   - discriminant: text
     value:
       title: Conversemos tu próximo proyecto

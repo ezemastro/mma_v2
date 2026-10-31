@@ -1,11 +1,11 @@
 contacto:
-  telefonoTexto: (+54) 9 11 4157-6009
-  telefonoNumero: '+5491141576009'
-  whatsappNumero: '5491141576009'
+  telefonoTexto: (+54) 9 11 2578-0630
+  telefonoNumero: '+5491125780630'
+  whatsappNumero: '5491125780630'
   email: consultas@mastropietro.com.ar
-  direccionTexto: Puertos del Lago, Escobar, Buenos Aires, Argentina
-  mapaLat: -34.345508
-  mapaLng: -58.734555
+  direccionTexto: 'Av. de Mayo 953 5to "A" CABA'
+  mapaLat: -34.608803
+  mapaLng: -58.379932
   formularioDestino: marcelomastropietro@gmail.com
 redes:
   youtubeUrl: https://www.youtube.com/@marcelomastropietro

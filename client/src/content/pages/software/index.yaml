@@ -6,6 +6,26 @@ caracteristicas:
   - title: Responde al Reglamento CIRSOC 201-05
     icon: software-reglamento
 captura: /src/assets/cms/software/captura.png
+programas:
+  - title: MASCalculador (versión online)
+    url: https://mascalculador.mastropietro.com.ar
+    descripcion: >-
+      Versión online del programa, sin instalación. Suma tres módulos nuevos a
+      los tradicionales de losas, vigas, columnas y bases.
+    modulos:
+      - Cabezales
+      - Vigas de fundación
+      - Muros de submuración
+      - Losas
+      - Vigas
+      - Columnas
+      - Bases
+  - title: MASHiperestáticos
+    url: https://mashiperestaticos.mastropietro.com.ar
+    descripcion: Cálculo de solicitaciones de vigas continuas y pórticos.
+    modulos:
+      - Vigas continuas
+      - Pórticos hasta 6 nodos
 version: Actualización 1.0.1
 instaladorUrl: >-
   https://www.dropbox.com/scl/fi/swpssoz14ioea3h9vhzkq/INSTALADOR.msi?rlkey=28ng6xmty41d53ql3yjn16msm&dl=1
