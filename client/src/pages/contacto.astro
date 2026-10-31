@@ -8,7 +8,7 @@ const contacto = settings?.contacto;
 
 const mapSrc =
   contacto?.mapaLat != null && contacto?.mapaLng != null
-    ? `https://www.google.com/maps?q=${contacto.mapaLat},${contacto.mapaLng}&z=12&output=embed`
+    ? `https://www.google.com/maps?q=${contacto.mapaLat},${contacto.mapaLng}&z=16&output=embed`
     : null;
 ---
 
@@ -40,7 +40,7 @@ const mapSrc =
         <h2 class="text-2xl font-bold tracking-tight text-dark">Envianos un mensaje</h2>
 
         <form
-          action="https://formsubmit.co/marcelomastropietro@gmail.com"
+          action="https://formsubmit.co/consultas@mastropietro.com.ar"
           enctype="multipart/form-data"
           method="POST"
           class="mt-6 flex flex-col gap-4"

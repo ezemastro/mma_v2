@@ -8,15 +8,15 @@ export const settingsSchema = singleton({
       {
         telefonoTexto: fields.text({
           label: "Teléfono (texto visible)",
-          description: 'Ej: "(+54) 9 11 4157-6009"',
+          description: 'Ej: "(+54) 9 11 2578-0630"',
         }),
         telefonoNumero: fields.text({
           label: "Teléfono (número para el enlace tel:)",
-          description: 'Ej: "+5491141576009"',
+          description: 'Ej: "+5491125780630"',
         }),
         whatsappNumero: fields.text({
           label: "WhatsApp (número para wa.me)",
-          description: 'Ej: "5491141576009", sin signos ni espacios.',
+          description: 'Ej: "5491125780630", sin signos ni espacios.',
         }),
         email: fields.text({ label: "Correo electrónico" }),
         direccionTexto: fields.text({

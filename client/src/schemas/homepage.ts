@@ -9,12 +9,12 @@ import { astroImage } from "./image";
 const cardsVariante = fields.select({
   label: "Variante de diseño",
   description:
-    "Cuadrícula: tarjetas en grilla, alineadas a la izquierda. Imagen + lista: una imagen grande (ej." +
-    " certificado) junto a los ítems apilados. Franja compacta: franja de 4 columnas con ícono, título," +
-    " una línea y enlace, para listados cortos de enlaces.",
+    "Cuadrícula: tarjetas en grilla, alineadas a la izquierda. Fila + imagen: tres tarjetas centradas en" +
+    " fila y una imagen grande debajo (ej. certificado ISO). Franja compacta: franja de 4 columnas con" +
+    " ícono, título, una línea y enlace, para listados cortos de enlaces.",
   options: [
     { label: "Cuadrícula", value: "grid" },
-    { label: "Imagen + lista", value: "imagen-lista" },
+    { label: "Fila + imagen debajo", value: "imagen-debajo" },
     { label: "Franja compacta (4 columnas)", value: "franja" },
   ],
   defaultValue: "grid",
@@ -96,7 +96,7 @@ export const homepageSchema = singleton({
                 itemLabel: (item) => item.fields.title.value || "Tarjeta",
               },
             ),
-            image: astroImage("Imagen extra (usada en la variante Imagen + lista)"),
+            image: astroImage("Imagen extra (certificado que se muestra debajo en la variante Fila + imagen)"),
           }),
         },
         text: {

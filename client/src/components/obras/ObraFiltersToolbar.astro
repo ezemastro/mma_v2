@@ -19,11 +19,6 @@ const { categorias, clientes, total } = Astro.props;
 
 const inputClasses =
   "rounded-[var(--radius)] border border-slate-200 bg-white px-3.5 py-2.5 text-sm text-dark placeholder:text-muted focus:border-primary focus:outline-none focus:ring-2 focus:ring-primary/25";
-
-const chipClasses =
-  "group shrink-0 rounded-[var(--radius)] border border-slate-200 px-4 py-2 text-sm font-semibold text-dark transition-colors hover:border-primary hover:text-primary aria-pressed:border-primary aria-pressed:bg-primary aria-pressed:text-white";
-
-const countClasses = "text-muted group-aria-pressed:text-white/80";
 ---
 
 <div class="mb-8 flex flex-col gap-4">
@@ -35,6 +30,18 @@ const countClasses = "text-muted group-aria-pressed:text-white/80";
       placeholder="Buscar por título, cliente o ubicación"
       class:list={[inputClasses, "w-full sm:min-w-[14rem] sm:flex-1"]}
     />
+
+    <label class="sr-only" for="obras-categoria">Categoría</label>
+    <select id="obras-categoria" class:list={[inputClasses, "w-full cursor-pointer sm:w-auto"]}>
+      <option value="">Todas las categorías</option>
+      {
+        categorias.map((categoria) => (
+          <option value={categoria.slug}>
+            {categoria.label} ({categoria.count})
+          </option>
+        ))
+      }
+    </select>
 
     <label class="sr-only" for="obras-cliente">Cliente</label>
     <select id="obras-cliente" class:list={[inputClasses, "w-full cursor-pointer sm:w-auto"]}>
@@ -48,26 +55,6 @@ const countClasses = "text-muted group-aria-pressed:text-white/80";
       <option value="antiguas">Más antiguas</option>
       <option value="superficie">Mayor superficie</option>
     </select>
-  </div>
-
-  <div class="relative">
-    <div
-      class="flex gap-2 overflow-x-auto pb-1 pr-8 [scrollbar-width:none] [&::-webkit-scrollbar]:hidden"
-      role="group"
-      aria-label="Filtrar por categoría"
-    >
-      <button type="button" data-categoria-chip="" aria-pressed="true" class={chipClasses}>
-        Todas <span class={countClasses}>({total})</span>
-      </button>
-      {
-        categorias.map((categoria) => (
-          <button type="button" data-categoria-chip={categoria.slug} aria-pressed="false" class={chipClasses}>
-            {categoria.label} <span class={countClasses}>({categoria.count})</span>
-          </button>
-        ))
-      }
-    </div>
-    <div class="pointer-events-none absolute inset-y-0 right-0 w-8 bg-gradient-to-l from-white to-transparent" />
   </div>
 
   <div class="flex items-center justify-between gap-4 text-sm text-muted">

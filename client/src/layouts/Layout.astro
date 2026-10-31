@@ -109,10 +109,16 @@ const gtmId = settings?.gtmId;
 </html>
 
 <style>
-  html,
+  /* The body must be allowed to grow past the viewport or `position: sticky`
+     on the nav stops working: a body pinned to height:100% ends the sticky
+     containing block at the viewport, so the bar scrolls away. */
+  html {
+    height: 100%;
+  }
+
   body {
     margin: 0;
     width: 100%;
-    height: 100%;
+    min-height: 100%;
   }
 </style>

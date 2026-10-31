@@ -81,7 +81,7 @@ const clientes = [...new Set(obras.map((obra) => obra.data.cliente).filter(Boole
 
   const grid = document.getElementById("obras-grid") as HTMLElement;
   const cards = Array.from(document.querySelectorAll<HTMLAnchorElement>("[data-obra-card]"));
-  const chips = Array.from(document.querySelectorAll<HTMLButtonElement>("[data-categoria-chip]"));
+  const categoriaSelect = document.getElementById("obras-categoria") as HTMLSelectElement;
   const clienteSelect = document.getElementById("obras-cliente") as HTMLSelectElement;
   const searchInput = document.getElementById("obras-search") as HTMLInputElement;
   const ordenSelect = document.getElementById("obras-orden") as HTMLSelectElement;
@@ -111,9 +111,8 @@ const clientes = [...new Set(obras.map((obra) => obra.data.cliente).filter(Boole
   }
 
   function readCurrentUiState(): FilterState {
-    const activeChip = chips.find((chip) => chip.getAttribute("aria-pressed") === "true");
     return {
-      categoria: activeChip?.dataset.categoriaChip || "",
+      categoria: categoriaSelect.value,
       cliente: clienteSelect.value,
       q: searchInput.value,
       orden: (ordenSelect.value as SortOrder) || "recientes",
@@ -134,9 +133,7 @@ const clientes = [...new Set(obras.map((obra) => obra.data.cliente).filter(Boole
   }
 
   function applyState(state: FilterState) {
-    for (const chip of chips) {
-      chip.setAttribute("aria-pressed", String((chip.dataset.categoriaChip || "") === state.categoria));
-    }
+    categoriaSelect.value = state.categoria;
     clienteSelect.value = state.cliente;
     searchInput.value = state.q;
     ordenSelect.value = state.orden;
@@ -165,14 +162,9 @@ const clientes = [...new Set(obras.map((obra) => obra.data.cliente).filter(Boole
     writeStateToUrl(state);
   }
 
-  for (const chip of chips) {
-    chip.addEventListener("click", () => {
-      const state = readCurrentUiState();
-      state.categoria = chip.dataset.categoriaChip || "";
-      applyState(state);
-    });
-  }
-
+  categoriaSelect.addEventListener("change", () =>
+    applyState({ ...readCurrentUiState(), categoria: categoriaSelect.value }),
+  );
   clienteSelect.addEventListener("change", () => applyState({ ...readCurrentUiState(), cliente: clienteSelect.value }));
   ordenSelect.addEventListener("change", () =>
     applyState({ ...readCurrentUiState(), orden: ordenSelect.value as SortOrder }),

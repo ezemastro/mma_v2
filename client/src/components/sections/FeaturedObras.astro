@@ -3,18 +3,11 @@ import { getCollection } from "astro:content";
 import { Icon } from "astro-icon/components";
 import ObraCard from "../obras/ObraCard.astro";
 
-interface Props {
-  /** The obra shown in the hero: excluded here so its photo doesn't repeat. */
-  excludeSlug?: string | null;
-}
-
-const { excludeSlug } = Astro.props;
-
 // Replaces v1's auto-rotating TripleCarousel: a manual horizontal
 // scroll-snap row (no autoplay) of the obras marked `destacada` in
 // Keystatic, ordered by their `orden` field. The first one renders larger,
 // a small asymmetric touch instead of N identical tiles.
-const featured = (await getCollection("obras", (obra) => obra.data.destacada && obra.id !== excludeSlug)).sort(
+const featured = (await getCollection("obras", (obra) => obra.data.destacada)).sort(
   (a, b) => (a.data.orden ?? 0) - (b.data.orden ?? 0),
 );
 ---

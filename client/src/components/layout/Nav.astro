@@ -22,6 +22,7 @@ const isActive = (href: string) =>
 ---
 
 <nav
+  data-transparent={transparent ? "" : undefined}
   class:list={[
     "sticky top-0 z-50 flex h-16 max-h-18 items-center justify-between px-6 md:px-12",
     transparent
@@ -29,7 +30,7 @@ const isActive = (href: string) =>
       : "bg-white/90 backdrop-blur-sm shadow-sm",
   ]}
 >
-  <a href="/" aria-label="Ir a la página principal" class="flex h-full items-center gap-2.5 py-2">
+  <a href="/" aria-label="Ir a la página principal" data-nav-brand class="flex h-full items-center gap-2.5 py-2 transition-opacity duration-200">
     <Image src={logoMark} alt="" class="h-8 w-auto md:h-9" />
     <span class="flex flex-col leading-none">
       <span class="text-sm font-semibold text-dark md:text-base">Marcelo Mastropietro</span>
@@ -93,6 +94,25 @@ const isActive = (href: string) =>
   </details>
 </nav>
 
+<style>
+  /* Transparent only while the hero is behind the bar; once the page scrolls
+     it solidifies so the links stay readable over plain content. */
+  nav[data-transparent][data-scrolled] {
+    background-color: rgb(255 255 255 / 0.9);
+    box-shadow: 0 1px 2px rgb(0 0 0 / 0.06);
+    backdrop-filter: blur(4px);
+  }
+
+  /* The home hero shows the big logo lockup, so the bar keeps its brand hidden
+     until that hero logo leaves the viewport. Other pages never set the data
+     attribute and always show it. */
+  nav [data-nav-brand][data-hidden] {
+    opacity: 0;
+    visibility: hidden;
+    pointer-events: none;
+  }
+</style>
+
 <script is:inline>
   // Keep aria-expanded in sync with the native <details> open state and
   // close the mobile menu when a link inside it is clicked.
@@ -106,5 +126,44 @@ const isActive = (href: string) =>
         details.open = false;
       });
     });
+  });
+
+  const floatingNav = document.querySelector("nav[data-transparent]");
+  if (floatingNav) {
+    const sync = () => {
+      floatingNav.toggleAttribute("data-scrolled", window.scrollY > 8);
+    };
+    sync();
+    window.addEventListener("scroll", sync, { passive: true });
+  }
+
+  // The hero logo lives below the nav in the DOM, so it is not available yet
+  // when this inline script runs. Wait for the document to be parsed before
+  // looking it up and wiring the visibility observer.
+  document.addEventListener("DOMContentLoaded", function () {
+    if (typeof IntersectionObserver === "undefined") {
+      // No observer support: leave the brand visible.
+      return;
+    }
+
+    const heroLogo = document.querySelector("[data-hero-logo]");
+    const brand = document.querySelector("[data-nav-brand]");
+
+    // Pages without a hero logo (everything except home) never hide the brand.
+    if (!heroLogo || !brand) {
+      return;
+    }
+
+    const observer = new IntersectionObserver(
+      function (entries) {
+        entries.forEach(function (entry) {
+          // Hidden while the hero logo is on screen, shown once it leaves.
+          brand.toggleAttribute("data-hidden", entry.isIntersecting);
+        });
+      },
+      { threshold: 0 }
+    );
+
+    observer.observe(heroLogo);
   });
 </script>

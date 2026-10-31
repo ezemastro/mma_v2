@@ -28,6 +28,27 @@ export const softwareSchema = singleton({
       label: "A quién está dirigido y características",
       description: "Texto largo: a quién está dirigido el programa y cómo funciona.",
     }),
+    programas: fields.array(
+      fields.object(
+        {
+          title: fields.text({ label: "Nombre" }),
+          url: fields.url({ label: "URL del programa online" }),
+          descripcion: fields.text({ label: "Descripción", multiline: true }),
+          modulos: fields.array(fields.text({ label: "Módulo" }), {
+            label: "Módulos incluidos",
+            description: "Se muestran como etiquetas debajo de la descripción.",
+            itemLabel: (item) => item.value || "Módulo",
+          }),
+        },
+        { label: "Programa" },
+      ),
+      {
+        label: "Programas online gratuitos",
+        description:
+          "Programas que corren en el navegador. Se muestran en una sección propia, antes de la descarga del programa de escritorio.",
+        itemLabel: (item) => item.fields.title.value || "Programa",
+      },
+    ),
     captura: astroImage("Captura de pantalla del programa", "software"),
     version: fields.text({
       label: "Versión",

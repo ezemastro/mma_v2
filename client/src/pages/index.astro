@@ -4,7 +4,6 @@ import { getImage } from "astro:assets";
 import { reader } from "../lib/keystatic-reader";
 import Hero from "../components/sections/Hero.astro";
 import Cards from "../components/sections/Cards.astro";
-import Stats from "../components/sections/Stats.astro";
 import Clients from "../components/sections/Clients.astro";
 import Layout from "../layouts/Layout.astro";
 import Text from "../components/sections/Text.astro";
@@ -26,6 +25,16 @@ const logoImage = await getImage({ src: logoMark, width: 512 });
 const logoUrl = absoluteUrl(logoImage.src);
 const heroImage = heroObraEntry ? await getImage({ src: heroObraEntry.data.portada, width: 1200 }) : undefined;
 
+// The stats live in the hero (first screen) instead of their own section below
+// it, so pull them out of the ordered section list rather than assuming the
+// editor left them first in Keystatic.
+const statsSection = homeData.sections.find(
+  (section): section is Extract<
+    (typeof homeData.sections)[number],
+    { discriminant: "stats" }
+  > => section.discriminant === "stats",
+);
+
 // ProfessionalService: every value traces back to the settings singleton
 // (edited by the client in /keystatic) or the hero obra's own photo, no
 // invented facts.
@@ -42,32 +51,33 @@ const jsonLd = settings && {
 };
 ---
 
-<Layout title={homeData.header.title} jsonLd={jsonLd}>
+<Layout title={homeData.header.title} jsonLd={jsonLd} transparentNav>
   <Hero
     headline={homeData.header.headline}
     subtext={homeData.header.subtext}
-    heroObra={homeData.header.heroObra}
+    calculated={statsSection?.value.calculated}
+    projects={statsSection?.value.projects}
+    years={statsSection?.value.years}
+    clients={statsSection?.value.clients}
   />
+
+  <FeaturedObras />
 
   {
     homeData.sections.map((section, index) => {
       const id = `seccion-${index}`;
       switch (section.discriminant) {
         case "cards":
-          return <Cards {...section.value} id={id} isFirst={index === 0} />;
+          return <Cards {...section.value} id={id} />;
         case "stats":
-          return (
-            <>
-              <Stats {...section.value} id={id} isFirst={index === 0} />
-              <FeaturedObras excludeSlug={homeData.header.heroObra} />
-            </>
-          );
+          // Rendered inside <Hero> so the numbers land in the first screen.
+          return null;
         case "clients":
-          return <Clients {...section.value} id={id} isFirst={index === 0} />;
+          return <Clients {...section.value} id={id} />;
         case "text":
-          return <Text {...section.value} id={id} isFirst={index === 0} />;
+          return <Text {...section.value} id={id} />;
         case "publicaciones":
-          return <Publicaciones {...section.value} id={id} isFirst={index === 0} />;
+          return <Publicaciones {...section.value} id={id} />;
         default:
           return null;
       }
