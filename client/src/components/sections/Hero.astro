@@ -40,18 +40,13 @@ const stats = [
 
   <div class="hero-content flex flex-1 items-center justify-center px-4 pb-8 pt-24 md:pb-12 md:pt-28">
     <div class="flex w-full max-w-3xl flex-col items-center text-center">
-      <Image src={logoMark} alt="" data-hero-logo class="hero-logo h-24 w-auto md:h-36" />
+      <Image src={logoMark} alt="" data-hero-logo class="hero-logo h-36 w-auto md:h-52" />
       <p class="mt-5 text-3xl font-extrabold leading-none tracking-tight text-dark md:text-5xl">
         Marcelo Mastropietro
       </p>
       <p class="mt-2 text-xl font-medium leading-none text-primary md:text-3xl">Ingeniería</p>
 
-      <h1 class="hero-claim mt-7 max-w-2xl text-balance text-lg font-semibold leading-snug text-dark/85 md:mt-9 md:text-2xl">
-        {headline}
-      </h1>
-      <p class="hero-subtext mt-3 max-w-xl text-sm text-muted md:text-lg">{subtext}</p>
-
-      <div class="hero-actions mt-6 flex flex-wrap justify-center gap-3">
+      <div class="hero-actions mt-10 flex flex-wrap justify-center gap-3">
         <a
           href="/obras"
           class="rounded-[var(--radius)] bg-primary px-6 py-3 font-semibold text-white transition-colors hover:bg-primary-dark"
@@ -65,6 +60,11 @@ const stats = [
           Contacto
         </a>
       </div>
+
+      <h1 class="hero-claim mt-12 max-w-2xl text-balance text-lg font-semibold leading-snug text-dark/85 md:mt-20 md:text-2xl">
+        {headline}
+      </h1>
+      <p class="hero-subtext mt-3 max-w-xl text-sm text-muted md:text-lg">{subtext}</p>
     </div>
   </div>
 
@@ -97,24 +97,52 @@ const stats = [
     );
   }
 
-  /* Short viewports (small phones, landscape, laptop windows under 720px):
-     tighten the stack so the four stats still land above the fold. */
-  @media (max-height: 720px) {
-    section.hero .hero-content {
-      padding-top: 4rem;
-      padding-bottom: 0.75rem;
-    }
+  /* The stats band must never peek half-cut at the bottom: below ~960px of
+     viewport height the stack tightens so the whole band stays above the fold.
+     A second, tighter tier covers small laptops and landscape phones. */
+  /* The logo keeps its mobile size; only desktop windows get the shorter mark
+     so the band fits. */
+  @media (max-height: 960px) and (min-width: 768px) {
     section.hero .hero-logo {
-      height: 4.5rem;
+      height: 12rem;
     }
-    section.hero .hero-claim {
-      margin-top: 1.25rem;
+  }
+
+  @media (max-height: 760px) and (min-width: 768px) {
+    section.hero .hero-logo {
+      height: 9rem;
     }
-    section.hero .hero-subtext {
-      font-size: 0.8125rem;
+  }
+
+  @media (max-height: 960px) {
+    section.hero .hero-content {
+      padding-top: 6rem;
+      padding-bottom: 2rem;
     }
     section.hero .hero-actions {
-      margin-top: 1.25rem;
+      margin-top: 2rem;
+    }
+    section.hero .hero-claim {
+      margin-top: 3rem;
+    }
+    section.hero .hero-subtext {
+      font-size: 0.9375rem;
+    }
+  }
+
+  @media (max-height: 760px) {
+    section.hero .hero-content {
+      padding-top: 4.5rem;
+      padding-bottom: 1rem;
+    }
+    section.hero .hero-actions {
+      margin-top: 1.5rem;
+    }
+    section.hero .hero-claim {
+      margin-top: 2rem;
+    }
+    section.hero .hero-subtext {
+      font-size: 0.875rem;
     }
   }
 </style>

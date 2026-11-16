@@ -35,6 +35,9 @@ sections:
       subtitle: Para Arquitectos y Empresas
       variante: grid
       content:
+        - title: Inspección y/o Verificación de Estructuras Ejecutadas
+          icon: inspeccion-verificacion
+          link: {}
         - title: Diseño y Cálculo Estructural
           icon: diseno-calculo-estructural
           link: {}
@@ -44,9 +47,6 @@ sections:
         - title: Pericias Técnicas
           icon: pericias-tecnicas
           link: {}
-        - title: Inspección y/o Verificación de Estructuras Ejecutadas
-          icon: inspeccion-verificacion
-          link: {}
   - discriminant: text
     value:
       title: Ing. Marcelo Mastropietro
@@ -55,7 +55,7 @@ sections:
       image: /src/assets/cms/sections/3/value/image.webp
   - discriminant: cards
     value:
-      title: Curriculum
+      title: Currículum
       subtitle: Ing. Marcelo Mastropietro
       variante: franja
       tono: muted
@@ -86,10 +86,7 @@ sections:
         - title: Un Libro para Arquitectos
           subtitle: Escrito por el Ing. Marcelo Mastropietro
           image: /src/assets/cms/sections/5/value/content/0/image.webp
-          link:
-            href: >-
-              https://articulo.mercadolibre.com.ar/MLA-722507965-el-hormigon-para-arquitectos-ed-nobuko-_JM
-            label: Ver en Mercado Libre
+          link: {}
         - title: MMA en la Revista CARAS
           subtitle: Reportaje al Ing. Marcelo Mastropietro
           image: /src/assets/cms/sections/5/value/content/1/image.webp
