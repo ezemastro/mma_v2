@@ -1,0 +1,13 @@
+titulo: Fasano Las Piedras 89
+anio: 2026
+cliente: OIA
+superficie: 680
+ubicacion: Punta del Este, Uruguay
+categorias:
+  - barrios-privados
+  - internacional
+descripcion: Estructura de hormigón tradicional.
+portada: portada.jpg
+galeria:
+  - galeria/0.jpg
+destacada: false
