@@ -1,0 +1,12 @@
+titulo: Pelliza 655
+anio: 2025
+cliente: Besonias Almeida Arq.
+superficie: 275
+ubicacion: Olivos
+categorias:
+  - residencial
+descripcion: Estructura de hormigón tradicional.
+portada: portada.png
+galeria:
+  - galeria/0.png
+destacada: false
