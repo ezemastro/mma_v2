@@ -1,0 +1,12 @@
+titulo: Navarro 3334
+anio: 2026
+cliente: Mónaco - Moreno Arqs
+superficie: 1259
+ubicacion: CABA
+categorias:
+  - edificios
+descripcion: Edificio de PB y 8 pisos. Estructura de hormigón tradicional.
+portada: portada.png
+galeria:
+  - galeria/0.png
+destacada: false
