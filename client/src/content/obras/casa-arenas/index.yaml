@@ -1,0 +1,12 @@
+titulo: Casa Arenas
+anio: 2025
+cliente: Racional Arquitectura
+superficie: 328
+ubicacion: Tortuguitas
+categorias:
+  - barrios-privados
+descripcion: Estructura de hormigón tradicional.
+portada: portada.png
+galeria:
+  - galeria/0.png
+destacada: false
