@@ -1,0 +1,12 @@
+titulo: Brown 241 (Local Mostaza)
+anio: 2026
+cliente: Mostaza y Pan SA
+superficie: 319
+ubicacion: Bahía Blanca
+categorias:
+  - local-comercial
+descripcion: Estructura mixta.
+portada: portada.jpg
+galeria:
+  - galeria/0.jpg
+destacada: false
