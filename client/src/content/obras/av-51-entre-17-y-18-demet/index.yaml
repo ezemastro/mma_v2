@@ -1,0 +1,12 @@
+titulo: Av. 51 entre 17 y 18 (Demet)
+anio: 2026
+cliente: Yacoub
+superficie: 2345
+ubicacion: La Plata
+categorias:
+  - edificios
+descripcion: Edificio de PB + 11 pisos. Estructura de hormigón tradicional.
+portada: portada.png
+galeria:
+  - galeria/0.png
+destacada: false
