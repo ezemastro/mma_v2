@@ -1,0 +1,12 @@
+titulo: Puerto Nizuc 99
+anio: 2026
+cliente: Arq. Dario Cegla
+superficie: 400
+ubicacion: Hudson
+categorias:
+  - barrios-privados
+descripcion: Estructura de hormigón tradicional.
+portada: portada.jpeg
+galeria:
+  - galeria/0.jpeg
+destacada: false
