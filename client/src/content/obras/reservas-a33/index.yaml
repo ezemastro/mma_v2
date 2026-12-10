@@ -1,0 +1,12 @@
+titulo: Reservas A33
+anio: 2026
+cliente: Arq. Javier Manzano
+superficie: 315
+ubicacion: "Estructura de hormigón tradicional.\tHudson"
+categorias:
+  - barrios-privados
+descripcion: Estructura de hormigón tradicional.
+portada: portada.jpeg
+galeria:
+  - galeria/0.jpeg
+destacada: false
