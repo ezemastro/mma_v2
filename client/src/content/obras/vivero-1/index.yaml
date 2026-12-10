@@ -1,0 +1,12 @@
+titulo: Vivero 1
+anio: 2025
+cliente: Arq. Trono Carmona
+superficie: 238
+ubicacion: Pilar
+categorias:
+  - barrios-privados
+descripcion: Estructura con viguetas y ladrillos portantes.
+portada: portada.jpg
+galeria:
+  - galeria/0.jpg
+destacada: false
