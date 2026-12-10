@@ -1,0 +1,13 @@
+titulo: Francisco Camet 4531
+anio: 2025
+cliente: Estudio Arquintegrada
+superficie: 8000
+ubicacion: Villa Olímpica, CABA
+categorias:
+  - grandes-edificios
+  - grandes-obras
+descripcion: Estructura de hormigón tradicional.
+portada: portada.png
+galeria:
+  - galeria/0.png
+destacada: false
