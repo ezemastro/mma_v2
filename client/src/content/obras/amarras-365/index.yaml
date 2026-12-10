@@ -1,0 +1,12 @@
+titulo: Amarras 365
+anio: 2025
+cliente: Arq. Trono Carmona
+superficie: 483
+ubicacion: Puertos del Lago, Escobar
+categorias:
+  - puertos-del-lago
+descripcion: Estructura de hormigón tradicional.
+portada: portada.jpeg
+galeria:
+  - galeria/0.jpeg
+destacada: false
