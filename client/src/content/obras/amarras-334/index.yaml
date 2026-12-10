@@ -1,0 +1,12 @@
+titulo: Amarras 334
+anio: 2025
+cliente: Social Arquitectos
+superficie: 800
+ubicacion: Puertos del Lago, Escobar
+categorias:
+  - puertos-del-lago
+descripcion: Estructura de hormigón tradicional con grandes luces.
+portada: portada.jpeg
+galeria:
+  - galeria/0.jpeg
+destacada: false
