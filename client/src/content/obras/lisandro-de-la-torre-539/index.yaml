@@ -1,0 +1,12 @@
+titulo: Lisandro de la Torre 539
+anio: 2026
+cliente: Igarzabal - Goldberg
+superficie: 414
+ubicacion: Vicente Lopez
+categorias:
+  - residencial
+descripcion: Estructura de hormigón tradicional.
+portada: portada.png
+galeria:
+  - galeria/0.png
+destacada: false
