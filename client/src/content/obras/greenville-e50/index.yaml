@@ -1,0 +1,12 @@
+titulo: Greenville E50
+anio: 2026
+cliente: Latitud Sur
+superficie: 331
+ubicacion: Hudson
+categorias:
+  - barrios-privados
+descripcion: Estructura de hormigón tradicional.
+portada: portada.jpg
+galeria:
+  - galeria/0.jpg
+destacada: false
