@@ -1,0 +1,12 @@
+titulo: Del Barco Centenera 949
+anio: 2025
+cliente: Atelier Matias Mosquera
+superficie: 274
+ubicacion: San Isidro
+categorias:
+  - residencial
+descripcion: Estructura tradicional de hormigón con micropilotes.
+portada: portada.jpg
+galeria:
+  - galeria/0.jpg
+destacada: false
