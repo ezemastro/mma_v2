@@ -1,0 +1,12 @@
+titulo: El Yacht 189
+anio: 2026
+cliente: Arq. Salvador Castro
+superficie: 582
+ubicacion: Nordelta, Tigre
+categorias:
+  - nordelta
+descripcion: Estructura de hormigón tradicional.
+portada: portada.jpeg
+galeria:
+  - galeria/0.jpeg
+destacada: false
