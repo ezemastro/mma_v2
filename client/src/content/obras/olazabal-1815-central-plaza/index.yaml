@@ -1,0 +1,16 @@
+titulo: Olazabal 1815 (Central Plaza)
+anio: 2026
+cliente: Inarch
+superficie: 5131
+ubicacion: CABA
+categorias:
+  - grandes-edificios
+  - local-comercial
+descripcion: >-
+  Edificio comercial de PB y 3 pisos con subsuelo. Estructura de hormigón
+  tradicional.
+portada: portada.jpg
+galeria:
+  - galeria/0.jpg
+destacada: true
+orden: 0
